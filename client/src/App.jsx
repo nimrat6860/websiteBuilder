@@ -9,7 +9,7 @@ import Dashboard from './pages/Dashboard'
 import WebsiteEditor from './pages/Editor'
 import Livesite from './pages/Livesite'
 import Pricing from './pages/Pricing'
-export const url = "http://localhost:8000"
+export const url = "https://websitebuilder-vbtw.onrender.com"
 const App = () => {
   useGetCurrentUser()
   const {userData} = useSelector(state => state.user) 
