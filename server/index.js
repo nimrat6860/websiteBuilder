@@ -16,7 +16,7 @@ const port = process.env.PORT || 5000
 app.use(express.json())//data will be in json form not null
 app.use(cookieParser())
 app.use(cors({
-    origin:"http://localhost:5173",
+    origin:"https://websitebuilder-1-r97b.onrender.com",
     credentials:true
 }))
 app.use("/api/auth",authRouter)
